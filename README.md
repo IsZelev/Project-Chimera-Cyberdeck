@@ -16,7 +16,7 @@ The build overall was a bit clunky and big, I was heavily inspired by @ArcticEnr
 # MK2: why did that not work anymore?
 
 I still had not realized that the keyboard was a problem until this version, so i bought a Rii xmini. huge upgrade since the wireless 2.4Ghz connector made me able to access instantly to the cyberdeck\
-The build is overall considerably smaller and more portable but still could be improved, so I got up and phoned my friend @Gabruken who knows Blender well enough to teach me.\
+The build is overall considerably smaller and more portable but still could be improved, so I got up and phoned my friend @gabrunken who knows Blender well enough to teach me.\
 Only other real upgrade was going from the touch 3.5inch LAFVIN screen to the GeekPi 7 inch display.
 
 # MK3: the final version
