@@ -11,7 +11,7 @@ I used to take models online and modify them until i got better at blender enoug
 
 Keyboard was foldable and bluetooth. way too hard to fit into the build and a bit unreliable and slow, since it had to connect to bluetooth first\
 the unability to use the keyboard in the terminal before setting up bluetooth left me unable to use the cyberdeck without having a second wired keyboard at hand.\
-The build overall was a bit clunky and big, I was heavily inspired by @ArcticEnrichmentCenter on GitHub (Jankbu on youtube) but his build didn't fit my needs.
+The build overall was a bit clunky and big, I was heavily inspired by @ArcticEnrichmentCenter on GitHub (Jankbu on youtube https://youtu.be/gIWp_F9PPzI?is=B_mTmd_3OEJTz3Ya) but I wanted to make a version I could call mine.
 
 # MK2: why did that not work anymore?
 
