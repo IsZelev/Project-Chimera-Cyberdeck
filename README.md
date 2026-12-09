@@ -34,6 +34,7 @@ Also my dear friend and roommate @BudinoSurelySweet designed some pretty cool st
 **SHORT HDMI** -CERRXIAN HDMI to Micro HDMI 0.3M\
 **MAGNET** -I used one of those magnet built for cupboards doors you can use anything\
 **OLD KEYBOARD** -Mcbazel foldable bluetooth keyboard (FOR MK1 AND MK2)\
+**OLD SCREEN** -LAFVIN 3,5inch 480x320 TFT Touch Screen
 
 
 # Operating System:
